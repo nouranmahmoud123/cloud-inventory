@@ -121,7 +121,10 @@ docs/              DOCUMENTATION.md and its screenshots
 - **Skip unknown types instead of failing**: one unknown server should not block the report.
 - **Separate loading, analysis and output**: each part can be tested and changed alone.
 
-## Limitations
-
-- Prices are static on-demand Linux prices for us-east-1. Real prices differ by region.
-- Only EC2 instances are covered.
+## Ideas for the next version
+- Read prices from the AWS Price List API instead of a fixed table
+- Include disks (EBS) and other services
+- Warn about servers that were stopped for a long time
+- Scan several regions in one run
+- Run the tests automatically on every change (continuous integration)
+- Package the tool as a container image
