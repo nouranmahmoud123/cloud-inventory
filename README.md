@@ -87,7 +87,8 @@ AWS mode is read only (it needs only `ec2:DescribeInstances`).
 ## Important: reports are snapshots
 
 A report file (like `report.html`) is created when you run the tool.
-If you change the prices or the data, run the tool again to create a new report.
+
+<img width="1830" height="1023" alt="image" src="https://github.com/user-attachments/assets/603f4370-482e-4715-9e15-079ac206a689" />
 
 ## Tests
 
