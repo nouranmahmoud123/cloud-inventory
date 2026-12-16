@@ -5,7 +5,13 @@ cost and writes a report. It works on a JSON file or on a live AWS account.
 
 **Full documentation:** [docs/DOCUMENTATION.md](docs/DOCUMENTATION.md) explains how to run the
 project and how every part of the code works.
+##
+**Prepared By:** Nouran Mahmoud
 
+**Track:** CA-47
+
+**Supervised By:** Dr. Josephine Elnahal
+##
 ## What it does
 
 - Loads servers from `servers.json` (or from AWS EC2 with `--source aws`)
