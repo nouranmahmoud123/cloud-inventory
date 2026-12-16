@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mini-cloud-inventory"
+version = "1.0.0"
+description = "Check a cloud server inventory, estimate the monthly cost and write reports."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []  # the core tool uses only the standard library
+
+[project.optional-dependencies]
+yaml = ["pyyaml"]
+aws = ["boto3"]
+dev = ["pytest", "ruff", "pyyaml", "boto3", "moto[ec2]>=5"]
+
+[project.scripts]
+cloud-inventory = "cloud_inventory.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

@@ -1,0 +1,153 @@
+{
+  "servers": [
+    {
+      "name": "web-01",
+      "instance_id": "i-c6bbc9fd715fe76ca",
+      "type": "t3.small",
+      "region": "us-east-1",
+      "availability_zone": "us-east-1a",
+      "state": "running",
+      "private_ip": "10.0.1.14",
+      "launch_time": "2026-01-12 T08:15:42+00:00",
+      "tags": {
+        "env": "prod",
+        "owner": "web-team",
+        "Name": "web-01"
+      }
+    },
+    {
+      "name": "web-02",
+      "instance_id": "i-b3193e0a754341150",
+      "type": "t3.small",
+      "region": "us-east-1",
+      "availability_zone": "us-east-1b",
+      "state": "running",
+      "private_ip": "10.0.2.27",
+      "launch_time": "2026-01-12T08:17:09+00:00",
+      "tags": {
+        "env": "prod",
+        "owner": "web-team",
+        "Name": "web-02"
+      }
+    },
+    {
+      "name": "db-01",
+      "instance_id": "i-627a5c5585ea57458",
+      "type": "m5.large",
+      "region": "us-east-1",
+      "availability_zone": "us-east-1a",
+      "state": "running",
+      "private_ip": "10.0.1.52",
+      "launch_time": "2025-11-03T13:02:31+00:00",
+      "tags": {
+        "env": "prod",
+        "owner": "data-team",
+        "Name": "db-01"
+      }
+    },
+    {
+      "name": "cache-01",
+      "instance_id": "i-92f286709c0e49310",
+      "type": "t3.micro",
+      "region": "eu-west-1",
+      "availability_zone": "eu-west-1a",
+      "state": "running",
+      "private_ip": "10.1.1.9",
+      "launch_time": "2026-02-20T10:44:18+00:00",
+      "tags": {
+        "env": "prod",
+        "owner": "web-team",
+        "Name": "cache-01"
+      }
+    },
+    {
+      "name": "dev-01",
+      "instance_id": "i-ee379b9c07ee2a1ce",
+      "type": "t3.micro",
+      "region": "eu-west-1",
+      "availability_zone": "eu-west-1b",
+      "state": "stopped",
+      "private_ip": "10.1.2.31",
+      "launch_time": "2026-03-05T07:30:55+00:00",
+      "tags": {
+        "env": "dev",
+        "owner": "dev-team",
+        "Name": "dev-01"
+      }
+    },
+    {
+      "name": "dev-02",
+      "instance_id": "i-8bdbd49fe3e4d9b58",
+      "type": "t3.medium",
+      "region": "eu-west-1",
+      "availability_zone": "eu-west-1b",
+      "state": "stopped",
+      "private_ip": "10.1.2.32",
+      "launch_time": "2026-03-05T07:33:02+00:00",
+      "tags": {
+        "env": "dev",
+        "owner": "dev-team",
+        "Name": "dev-02"
+      }
+    },
+    {
+      "name": "test-01",
+      "instance_id": "i-6bace3ca7ac8016f7",
+      "type": "t3.medium",
+      "region": "us-west-2",
+      "availability_zone": "us-west-2a",
+      "state": "running",
+      "private_ip": "10.2.1.77",
+      "launch_time": "2026-04-18T15:21:44+00:00",
+      "tags": {
+        "owner": "qa-team",
+        "Name": "test-01"
+      }
+    },
+    {
+      "name": "batch-01",
+      "instance_id": "i-b4bb348fa06dcaccb",
+      "type": "m5.large",
+      "region": "us-west-2",
+      "availability_zone": "us-west-2c",
+      "state": "stopped",
+      "private_ip": "10.2.3.18",
+      "launch_time": "2025-12-09T22:10:06+00:00",
+      "tags": {
+        "env": "staging",
+        "owner": "data-team",
+        "Name": "batch-01"
+      }
+    },
+    {
+      "name": "legacy-01",
+      "instance_id": "i-5715d27efaa37d252",
+      "type": "t2.nano",
+      "region": "us-east-1",
+      "availability_zone": "us-east-1c",
+      "state": "running",
+      "private_ip": "10.0.3.101",
+      "launch_time": "2024-08-27T09:05:50+00:00",
+      "tags": {
+        "env": "prod",
+        "owner": "ops-team",
+        "Name": "legacy-01"
+      }
+    },
+    {
+      "name": "api-01",
+      "instance_id": "i-e9e7bc4efb568b31d",
+      "type": "t3.small",
+      "region": "us-west-2",
+      "availability_zone": "us-west-2b",
+      "state": "running",
+      "private_ip": "10.2.2.40",
+      "launch_time": "2026-04-02T11:48:13+00:00",
+      "tags": {
+        "env": "staging",
+        "owner": "web-team",
+        "Name": "api-01"
+      }
+    }
+  ]
+}
